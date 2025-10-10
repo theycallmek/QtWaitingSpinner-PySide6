@@ -70,7 +70,10 @@ spinner.start() # starts spinning
 
 Enjoy!
 
-### Thanks:
+### Credits
 
-to [@z3ntu](https://github.com/z3ntu) for the groundwork. to
-[@snowwlex](https://github.com/snowwlex) for the widget itself. [@fbjorn](https://github.com/fbjorn) for updating to PyQt5.
+This package is a fork of [QtWaitingSpinner](https://github.com/z3ntu/QtWaitingSpinner) and includes contributions from the following developers:
+
+- [@z3ntu](https://github.com/z3ntu) for the original groundwork.
+- [@snowwlex](https://github.com/snowwlex) for the widget itself.
+- [@fbjorn](https://github.com/fbjorn) for updating the original project to PyQt5.
