@@ -53,7 +53,7 @@ class SpinnerConfigurator(QWidget):
         button_hbox = QHBoxLayout()
         self.setLayout(grid)
         self.setWindowTitle("QtWaitingSpinner Configurator")
-        self.setWindowFlags(Qt.Dialog)
+        self.setWindowFlags(Qt.WindowType.Dialog)
 
         # SPINNER
         self.spinner = WaitingSpinner(self)
