@@ -3,18 +3,19 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pyqtspinner"
+name = "qtwaitingspinner-pyside6"
 version = "1.0.0"
 authors = [
     { name="z3ntu", email="z3ntu@z3ntu.xyz" },
     { name="snowwlex", email="snowwlex@gmail.com" },
     { name="fbjorn", email="fbjorn@gmail.com" },
+    { name="rbazile", email="romain@bazile.io" }
 ]
 description = "A highly configurable, custom Qt widget for showing 'waiting' or 'loading' spinner icons in Qt applications."
 readme = "README.md"
 requires-python = ">=3.7"
 license = { file = "LICENSE" }
-keywords = ["qt", "spinner", "pyqt", "pyside", "QtWaitingSpinner"]
+keywords = ["qt", "spinner", "pyside", "QtWaitingSpinner"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
@@ -33,8 +34,8 @@ dependencies = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/z3ntu/QtWaitingSpinner"
-"Repository" = "https://github.com/py-do/pyqt-spinner"
+"Homepage" = "https://github.com/theycallmek/QtWaitingSpinner-PySide6"
+"Repository" = "https://github.com/theycallmek/QtWaitingSpinner-PySide6"
 
 [project.scripts]
 pyqtspinner-conf = "pyqtspinner.configurator:main"
